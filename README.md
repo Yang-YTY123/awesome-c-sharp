@@ -1133,6 +1133,7 @@ A curated list of awesome C# frameworks, libraries and software.
 * [chummer5a/chummer5a](https://github.com/chummer5a/chummer5a) - Character generator for Shadowrun 5th edition
 * [magicdict/MongoCola](https://github.com/magicdict/MongoCola) - A MongoDB Administration Tool
 * [jwallet/spy-spotify](https://github.com/jwallet/spy-spotify) - Spytify has moved to spytify/spytify
+* [Yang-YTY123/screen-off-keep-awake](https://github.com/Yang-YTY123/screen-off-keep-awake) - Windows-first .NET 10 + Avalonia tray app that truly powers off the laptop panel while keeping the machine awake and long jobs running; any key wakes it and it never locks the screen.
 
 ## Graphics and Media
 
